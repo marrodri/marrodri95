@@ -1,0 +1,15 @@
+<nav class="site-nav">
+  {% for item in site.data.navigation.main %}
+    <a href="{{ item.url | relative_url }}" class="{% if page.url == item.url %}active{% endif %}">
+      {{ item.title }}
+    </a>
+  {% endfor %}
+</nav>
+
+
+<!-- it works, but:
+ ** how can I make it hide by scrolling to the left?
+ ** how can I add some icons like another jekyll theme?
+** how can I add a hover effect in the navbar where each button gives a reaction?
+
+ -->

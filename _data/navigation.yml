@@ -1,0 +1,11 @@
+main:
+  - title: "About Me"
+    url: /about/
+  - title: "Blog"
+    url: /blog/
+  - title: "Projects"
+    url: /projects/
+  - title: "Experience"
+    url: /experience/
+  - title: "Private Tutoring"
+    url: /tutoring/
