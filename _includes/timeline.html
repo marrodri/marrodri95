@@ -1,0 +1,24 @@
+<!-- most important line component -->
+{% assign projects = site.projects | sort: "date" | reverse %}
+
+<ul class="project-timeline">
+  {% for project in projects %}
+    <li class="timeline-item">
+
+      <time class="timeline-date"
+            datetime="{{ project.date | date: '%Y-%m-%d' }}">
+        {{ project.date | date: "%B %Y" }}
+      </time>
+
+      <a class="timeline-link"
+         href="{{ project.url | relative_url }}">
+        {{ project.title }}
+      </a>
+
+      <p class="timeline-description">
+        {{ project.description }}
+      </p>
+
+    </li>
+  {% endfor %}
+</ul>

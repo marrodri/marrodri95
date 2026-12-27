@@ -6,6 +6,4 @@ permalink: /projects/
 
 # My Projects
 
-- Elegoo
-- Dynamixel System Identification
-- SFMLPokedex
+{% include timeline.html %}

@@ -22,13 +22,19 @@
 {"@context":"https://schema.org","@type":"WebPage","description":"CSE29 Personal Website for Lab 10","headline":"Projects","url":"http://localhost:4000/projects/"}</script>
 <!-- End Jekyll SEO tag -->
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=49ed265e77e2fea1d418be0fe30517a5e3e3ae0f">
+    <link rel="stylesheet" href="/assets/css/style.css?v=de45b0c501c5e9c6eead3248b906e1f4d00a7633">
     <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
     
+<!-- head-custom.html
+     This file is to link css sheets. 
+-->
 <link rel="stylesheet"
       href="/assets/css/navbar.css">
+
+<link rel="stylesheet"
+      href="/assets/css/timeline.css">
   </head>
   <body>
     <div class="wrapper">
@@ -78,15 +84,80 @@
 ** how can I add a hover effect in the navbar where each button gives a reaction?
 
  -->
+        
       </header>
       <section>
 
       <h1 id="my-projects">My Projects</h1>
 
-<ul>
-  <li>Elegoo</li>
-  <li>Dynamixel System Identification</li>
-  <li>SFMLPokedex</li>
+<!-- most important line component -->
+
+<ul class="project-timeline">
+  
+    <li class="timeline-item">
+
+      <time class="timeline-date" datetime="2026-06-01">
+        June 2026
+      </time>
+
+      <a class="timeline-link" href="/projects/elegoo/">
+        Elegoo First Project
+      </a>
+
+      <p class="timeline-description">
+        Development of a first project with Elegoo
+      </p>
+
+    </li>
+  
+    <li class="timeline-item">
+
+      <time class="timeline-date" datetime="2026-06-01">
+        June 2026
+      </time>
+
+      <a class="timeline-link" href="/projects/dynamixel-sysid/">
+        Dynamixel System Identification
+      </a>
+
+      <p class="timeline-description">
+        Motor parameter estimation and simulation validation using MuJoCo.
+      </p>
+
+    </li>
+  
+    <li class="timeline-item">
+
+      <time class="timeline-date" datetime="2025-09-01">
+        September 2025
+      </time>
+
+      <a class="timeline-link" href="/projects/biped/">
+        Biped
+      </a>
+
+      <p class="timeline-description">
+        Works done for a biped project as a research assistant in caltec
+      </p>
+
+    </li>
+  
+    <li class="timeline-item">
+
+      <time class="timeline-date" datetime="2023-12-12">
+        December 2023
+      </time>
+
+      <a class="timeline-link" href="/projects/sfml-pokedex/">
+        SFMLPokedex
+      </a>
+
+      <p class="timeline-description">
+        Game simulator of a pokedex made with SFML
+      </p>
+
+    </li>
+  
 </ul>
 
 

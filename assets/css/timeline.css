@@ -1,0 +1,61 @@
+.project-timeline {
+    list-style: none;
+    border-left: 2px solid #d1d5db;
+    padding: 0 0 0 24px;
+    margin: 25px 0;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 30px;
+}
+
+/* work here, to add a hover fade effect with a border */
+/* .timeline-item:hover {
+    position: relative;
+    padding-bottom: 15px;
+} */
+
+/* Timeline dot */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -31px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background-color: #267cb9;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+/* Project date */
+.timeline-date {
+    display: block;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+/* Clickable project title */
+.timeline-link {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+    color: #267cb9;
+    text-decoration: none;
+}
+
+.timeline-link:hover {
+    text-decoration: underline;
+}
+
+/* Project description */
+.timeline-description {
+    margin-top: 5px;
+    color: #666;
+}
+
+.timeline-item:hover::before {
+    background-color: #174c73;
+}
