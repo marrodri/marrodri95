@@ -6,4 +6,9 @@ permalink: /blog/
 
 # Creative Developer Blog
 
-- Trying my first elegoo for the first time.
+
+{% include timeline.html 
+    items=site.posts
+    theme="blog"
+    linked="yes"
+%}

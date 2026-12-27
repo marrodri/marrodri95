@@ -6,4 +6,8 @@ permalink: /projects/
 
 # My Projects
 
-{% include timeline.html %}
+{% include timeline.html 
+    items=site.projects
+    theme="projects"
+    linked="yes"
+%}

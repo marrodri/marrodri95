@@ -21,20 +21,46 @@ and previous work experiences that I have done so far.
 ## Experience
 
 ### Career
-### Academic
+
+{% include timeline.html
+    items=site.data.experience.career
+    theme="career"
+    linked="no" 
+%}
+
+### Education
+
+{% include timeline.html
+    items=site.data.experience.education
+    theme="education"
+    linked="no"
+%}
 
 
 ### Other Interests
-- Web Design, UI/UX
-- Robotics
-- Photography
-- Foreign Languages (日本語, 中文)
-- Running/Trail Hike
-- CAD/3D Modeling
-- Reading
-- Mathematics
 
 
+<ul class="interests-grid">
+    <li>Web Design, UI/UX</li>
+    <li>Robotics</li>
+    <li>Photography</li>
+    <li>CAD/3D Modeling</li>
+    <li>
+    <div>
+    Running/
+    </div>
+    <div>
+    Trail Hike
+    </div>
+    </li>
+    <li>Foreign Languages 
+    <div>
+    (日本語, 中文)
+    </div>
+    </li>
+    <li>Reading</li>
+    <li>Mathematics</li>
+</ul>
 
 
 

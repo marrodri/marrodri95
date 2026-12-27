@@ -1,0 +1,28 @@
+# set here your career and education bulletpoints.
+career:
+  - title: NASA Jet Propulsion Laboratory
+    date: "2026-06-01"
+    period: June 2026 - September 2026
+    description: Software Engineering Intern
+
+  - title: Caltech
+    date: "2025-09-01"
+    period: September 2025 - June 2026
+    description: Robotics Research Fellow
+
+
+  - title: Pasadena City College
+    date: "2023-09-01"
+    period: September 2023 - May 2026
+    description: STEM Tutor
+
+education:
+  - title: University of California, San Diego
+    date: "2026-09-01"
+    period: 2026 - Present
+    description: B.S. in Computer Engineering
+
+  - title: Pasadena City College
+    date: "2019-01-01"
+    period: 2019 - 2026
+    description: Undergraduate Transfer Studies

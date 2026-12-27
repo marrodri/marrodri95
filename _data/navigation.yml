@@ -5,7 +5,7 @@ main:
     url: /blog/
   - title: "Projects"
     url: /projects/
-  - title: "Experience"
-    url: /experience/
   - title: "Private Tutoring"
     url: /tutoring/
+  # - title: "Experience"
+  #   url: /experience/

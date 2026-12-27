@@ -1,24 +1,39 @@
 <!-- most important line component -->
-{% assign projects = site.projects | sort: "date" | reverse %}
+{% assign entries = include.items | sort: "date" | reverse %}
+<ul class="timeline timeline--{{ include.theme | default: 'default' }}">
+  {% for item in entries %} 
+  <li class="timeline-item">
 
-<ul class="project-timeline">
-  {% for project in projects %}
-    <li class="timeline-item">
+    {% if item.period %}
+        <span class="timeline-date">
+            {{ item.period }}
+        </span>
+    {% else %}
+        <time
+        class="timeline-date"
+        datetime="{{ item.date | date: '%Y-%m-%d' }}">
+        {{ item.date | date: "%B %Y" }}
+        </time>
+    {% endif %}
 
-      <time class="timeline-date"
-            datetime="{{ project.date | date: '%Y-%m-%d' }}">
-        {{ project.date | date: "%B %Y" }}
-      </time>
+    {% if include.linked == "yes" and item.url %}
+        <a class="timeline-title timeline-link" 
+            href="{{ item.url | relative_url }}">
+                {{ item.title }}
+        </a>
+    {% else %}
+        <span class="timeline-title">
+            {{ item.title }}
+        </span>
+    {% endif %}
+    
+    {% if item.description %}
+        <p class="timeline-description">
+            {{ item.description }}
+        </p>
+    {% endif %}
+</li>
 
-      <a class="timeline-link"
-         href="{{ project.url | relative_url }}">
-        {{ project.title }}
-      </a>
-
-      <p class="timeline-description">
-        {{ project.description }}
-      </p>
-
-    </li>
+  <!-- keep this disabled for now. -->
   {% endfor %}
 </ul>

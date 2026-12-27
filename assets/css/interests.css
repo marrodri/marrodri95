@@ -1,0 +1,49 @@
+
+
+.interests-grid {
+    --interest-grid-color: #267cb9;
+    --interest-grid-background: #edf5fc;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+
+    list-style-position: inside;
+    padding: 10px 5px;
+    margin: 20px 0;
+    
+    border: 3px solid var(--interest-grid-color);
+    border-radius: 15px;
+
+    /* background-color: var(--interest-grid-background);
+    color: var(--interest-color); */
+}
+
+.interests-grid li {
+    --interest-color: #267cb9;
+    --interest-background: #c3e1fb;
+    padding: 10px 5px;
+    margin: 0px 10px;
+    align-items: center;
+    justify-content: center;
+    
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+
+    /* border: 2px solid var(--interest-color); */
+    border-radius: 12px;
+    
+    
+    background-color: var(--interest-background);
+    color: var(--interest-color);
+
+    /* font-weight: 500; */
+}
+
+/* make it responsive. */
+@media screen and (max-width: 480px) {
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+}
