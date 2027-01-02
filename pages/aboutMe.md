@@ -11,7 +11,8 @@ majoring in Computer Engineering at UCSD.
 Right now, I'm a Junior in UCSD.
 Before arriving U.S.A, I grew up most of my life in Guadalajara, Jalisco, Mexico.
 
-![bird](../bird.jpg)
+![jpl_summer26_internship](../assets/photos/jpl_summer26.JPG)
+*Photo taken on my summer internship 2026 at JPL.*
 
 This site is used as my portfolio and professional blog, which 
 were I will make posts connected with projects related with Computer Engineering

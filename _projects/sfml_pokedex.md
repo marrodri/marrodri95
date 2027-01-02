@@ -15,5 +15,3 @@ published: true
 ## Methodology
 
 ## Results
-
-## Future Work

@@ -6,7 +6,30 @@
       href="{{ '/assets/css/navbar.css' | relative_url }}">
 
 <link rel="stylesheet"
+      href="{{ '/assets/css/transitions.css' | relative_url }}">
+
+<link rel="stylesheet"
       href="{{ '/assets/css/timeline.css' | relative_url }}">
 
 <link rel="stylesheet"
       href="{{ '/assets/css/interests.css' | relative_url }}">
+
+<!-- debugging script for transition.  -->
+<script>
+    window.addEventListener("pagereveal", (event) => {
+        const transition = event.viewTransition;
+
+        if (!transition) {
+            console.log("No view transition initiated");
+            return;
+        }
+
+        transition.ready
+            .then(() => {
+                console.log("View transition ready");
+            })
+            .catch((error) => {
+                console.warn("View transition skipped:", error);
+            });
+    });
+</script>

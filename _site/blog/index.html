@@ -10,8 +10,8 @@
 <meta name="generator" content="Jekyll v3.10.0" />
 <meta property="og:title" content="Blog" />
 <meta property="og:locale" content="en_US" />
-<meta name="description" content="CSE29 Personal Website for Lab 10" />
-<meta name="twitter:description" property="og:description" content="CSE29 Personal Website for Lab 10" />
+<meta name="description" content="Marthel Rodriguez Developer Blog" />
+<meta name="twitter:description" property="og:description" content="Marthel Rodriguez Developer Blog" />
 <link rel="canonical" href="http://localhost:4000/blog/" />
 <meta property="og:url" content="http://localhost:4000/blog/" />
 <meta property="og:site_name" content="marrodri95" />
@@ -19,10 +19,10 @@
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Blog" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"CSE29 Personal Website for Lab 10","headline":"Blog","url":"http://localhost:4000/blog/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"Marthel Rodriguez Developer Blog","headline":"Blog","url":"http://localhost:4000/blog/"}</script>
 <!-- End Jekyll SEO tag -->
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=be6900820a6bfe91231f566cffba00980e497331">
+    <link rel="stylesheet" href="/assets/css/style.css?v=45a639c9f0028c746c440b6aaf62f70ae84214d1">
     <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
@@ -34,10 +34,33 @@
       href="/assets/css/navbar.css">
 
 <link rel="stylesheet"
+      href="/assets/css/transitions.css">
+
+<link rel="stylesheet"
       href="/assets/css/timeline.css">
 
 <link rel="stylesheet"
       href="/assets/css/interests.css">
+
+<!-- debugging script for transition.  -->
+<script>
+    window.addEventListener("pagereveal", (event) => {
+        const transition = event.viewTransition;
+
+        if (!transition) {
+            console.log("No view transition initiated");
+            return;
+        }
+
+        transition.ready
+            .then(() => {
+                console.log("View transition ready");
+            })
+            .catch((error) => {
+                console.warn("View transition skipped:", error);
+            });
+    });
+</script>
   </head>
   <body>
     <div class="wrapper">
@@ -46,13 +69,7 @@
 
         
 
-        <p>CSE29 Personal Website for Lab 10</p>
-
-        
-        <p class="view"><a href="https://github.com/marrodri/marrodri95">View the Project on GitHub <small>marrodri/marrodri95</small></a></p>
-        
-
-        
+        <p>Marthel Rodriguez Developer Blog</p>
 
         
         
@@ -85,8 +102,7 @@
  -->
         
       </header>
-      <section>
-
+      <section class="page-content">
       <h1 id="creative-developer-blog">Creative Developer Blog</h1>
 
 <!-- most important line component -->
@@ -140,7 +156,6 @@
   <!-- keep this disabled for now. -->
   
 </ul>
-
 
 
       </section>
